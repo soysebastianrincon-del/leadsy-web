@@ -1,10 +1,18 @@
 <!DOCTYPE html>
 <html lang="es-CO">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<title>Página no encontrada — Leadsy</title><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/css/styles.css"></head>
-<body class="dark" style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px">
-<main><img src="/assets/img/apple-touch-icon.png" alt="" width="72" height="72" style="margin:0 auto 28px;border-radius:18px">
-<h1 style="font-size:clamp(32px,5vw,52px)">Esta página no existe</h1>
-<p class="lead" style="margin:18px auto 32px">Puede que el enlace esté mal escrito o que la página se haya movido.</p>
-<a class="btn btn-mint" href="/">Volver al inicio</a></main>
+<title>Página no encontrada — Leadsy</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;background:#071a19;color:#fff;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.02em;margin:0;line-height:1.1}
+p{color:#c9d8d6;font-size:18px;margin:18px auto 32px;max-width:520px}
+a{display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:12px;background:#66c1c6;color:#071a19;font-weight:600;text-decoration:none}
+</style></head>
+<body><main>
+<h1>Esta página no existe</h1>
+<p>Puede que el enlace esté mal escrito o que la página se haya movido.</p>
+<a id="home" href="/">Volver al inicio</a>
+</main>
+<script>/* funciona en la dirección temporal de GitHub (/leadsy-web/) y en el dominio definitivo */
+if(location.pathname.indexOf('/leadsy-web/')===0)document.getElementById('home').href='/leadsy-web/';</script>
 </body></html>

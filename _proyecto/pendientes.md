@@ -16,3 +16,7 @@
 - [ ] Correo para temas de datos personales.
 - [ ] Gmail dueño de Search Console y Google Analytics; ID de medición G-XXXXXXX (va en assets/js/main.js, constante GA_ID).
 - [ ] Dominio definitivo para canonical, sitemap y Open Graph (se asumió https://www.leadsy.com.co).
+
+## Publicación
+- [ ] Activar GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Si el repo es privado y la cuenta es gratuita, Pages no está disponible: hay que hacerlo público como las otras webs.
+- [ ] Al pasar a www.leadsy.com.co: archivo CNAME, DNS hacia GitHub Pages, quitar noindex TEMPORAL, activar HTTPS en Settings → Pages.
