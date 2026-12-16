@@ -10,6 +10,15 @@
 - [ ] La conversación del hero es un ejemplo ilustrativo (inmobiliaria). Confirmar que les sirve o dar un caso real.
 - [ ] Integraciones: ¿se pueden mostrar logos oficiales de WhatsApp, Instagram, Shopify, etc.? Por ahora van íconos genéricos.
 
+## Página Trafficker Digital y mejoras por competencia (2026-12-16)
+- [ ] Proceso de pauta (Diagnóstico → Estrategia y creativos → Lanzamiento → Optimización → Informe): lo escribimos nosotros como guía; validar que así trabaja Leadsy y con qué frecuencia se entrega el informe.
+- [ ] Plataformas de pauta: se pusieron solo Instagram, Facebook y WhatsApp (Meta). ¿También Google Ads o TikTok?
+- [ ] ¿La pauta se vende sola o solo junto al agente? (FAQ marcada PENDIENTE en la página).
+- [ ] ¿La inversión en anuncios va aparte del valor del servicio? (FAQ marcada PENDIENTE). ¿Se quiere mostrar precio del servicio?
+- [ ] Paso a una persona (el agente transfiere a un asesor con resumen): confirmar que Leadsy lo hace así. Ejemplo de "Andrea, asesora" es ilustrativo.
+- [ ] "Cómo funciona" en 3 pasos y entrenamiento con web/catálogo/PDF: confirmar.
+- [ ] Ideas de la competencia que NO se pusieron por falta de datos reales: logos de clientes, testimonios con cifras, sello de proveedor oficial de la API de WhatsApp (evita bloqueos), calculadora de retorno. Si Leadsy tiene alguno, se agrega.
+
 ## Legales (bloquean publicación)
 - [ ] Razón social y NIT de Leadsy.
 - [ ] Dirección y ciudad.

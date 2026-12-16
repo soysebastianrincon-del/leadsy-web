@@ -68,6 +68,7 @@
 
   /* ---------- Conversación del hero (efecto protagonista) ---------- */
   const chat = document.getElementById('chat');
+  if (!chat) return; // solo existe en el inicio
   const msgs = [...chat.querySelectorAll('.msg')];
   const st = document.getElementById('st'), obj = document.getElementById('obj');
   const score = document.getElementById('score'), next = document.getElementById('next');
