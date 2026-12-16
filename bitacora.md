@@ -1,0 +1,12 @@
+# Bitácora — Leadsy
+
+- 2026-12-16 · Inicio · webs-directora · Rediseño de web existente (una página). Modo asumido: web propia/rediseño (Leadsy es de SINCE). Se leyó la web actual y la referencia respond.io (estilos de la referencia bloqueados en parte; se analizaron estructura y capturas).
+- 2026-12-16 · Dirección visual · taste (no instalada) → criterio propio sobre respond.io · Principios: hero oscuro con brillo, maqueta de producto protagonista, alternancia oscuro/claro.
+- 2026-12-16 · Sin sello IA · web-sin-sello-ia · Se quitaron las cajas de cifras (1,000+ / 620+ / 100%), sin etiquetas sobre títulos, sin vidrio, sin cinta de logos, un solo resaltado (24/7 en el H1, color sólido).
+- 2026-12-16 · Contrato · anti-ui-slop (criterio) · contrato-diseno.md escrito.
+- 2026-12-16 · Construcción · web-scrolling (criterio) + GSAP local · index.html, assets/css, assets/js.
+- 2026-12-16 · Copy · criterio propio · H1 nuevo ("Un agente comercial con IA que atiende a tus clientes 24/7"), filas de plataforma agrupan las 6 funciones en 3 bloques, FAQ duplicada unida (4→3), CTA final reescrito sin "totalmente garantizado" (pendiente de confirmar garantía), se corrigió el error "asistenetes".
+- 2026-12-16 · Legal/Google · webs-directora 6b · Aviso de cookies (Aceptar/Rechazar iguales, GA solo tras aceptar, GA_ID vacío en main.js), pie legal con PENDIENTES, politica-de-datos/ (plantilla 1, adaptada a contacto por WhatsApp), robots.txt, sitemap.xml, 404.html, favicon, Open Graph (assets/img/og.jpg), datos estructurados Organization + SoftwareApplication + FAQPage. Sin formularios → no aplica casilla de autorización.
+- 2026-12-16 · Revisión · Playwright · Escritorio 1440 y iPhone 13: sin errores de consola, sin desborde horizontal, con "Rechazar" no se hace ninguna petición externa. Corregido: texto del hero gris sobre oscuro, botón Rechazar invisible, tarjetas de canales corridas 24px (choque transición CSS/GSAP → hover con `translate`), horas partidas en la línea de tiempo, botón del menú móvil.
+- 2026-12-16 · Sin sello IA · web-sin-sello-ia (revisión final) · grep sin hallazgos (vidrio, texto degradado, cursiva, marquee, serif de siempre). Único resaltado: "24/7" en el H1, color sólido menta. Sin etiquetas sobre títulos, sin cajas de cifras, sin cinta de logos.
+- 2026-12-16 · No aplicado · taste, claude-seo (/seo page), review-animations, break-ui no instalados o no corridos en esta sesión → revisión manual.
