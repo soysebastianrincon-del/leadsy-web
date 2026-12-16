@@ -31,7 +31,7 @@
 ## Cambios pedidos 2026-12-16 (tarde) — hechos
 - [x] "Pauta" en el menú después de Plataforma (lleva a /trafficker-digital/).
 - [x] ROAS de 5x a 35x (dato de Sebastián) en la sección de pauta del inicio y en la página de pauta, con nota "Cada negocio es distinto".
-- [x] Pie: Leadsy, correo y medios de pago / condiciones comerciales (Global66, transferencia, factura electrónica, 5% asumido por SINCE).
+- [x] Pie: Leadsy, correo (el bloque de medios de pago se quitó después por pedido de Sebastián).
 - [x] Conversación del hero dentro de una caja de alto fijo: ya no hace saltar la página.
 - [x] Audios, imágenes, agenda y automatizaciones: bloque nuevo + nota de voz en la conversación del hero.
 - [x] Quitado todo lo de "14 días de prueba" y "sin tarjeta".
