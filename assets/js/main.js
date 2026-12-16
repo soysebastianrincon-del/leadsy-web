@@ -79,7 +79,11 @@
     st.className = 'status ' + cls; st.textContent = label; obj.textContent = o;
     score.style.width = w; next.innerHTML = '<b>Siguiente paso</b>' + n;
   };
-  const show = el => { el.style.display = ''; gsap.fromTo(el, { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: 'power2.out' }); };
+  const show = el => {
+    el.style.display = '';
+    chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }); // la conversación avanza dentro de su caja, sin mover la página
+    gsap.fromTo(el, { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: 'power2.out' });
+  };
 
   let visible = false, running = false;
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !running) loop(); }, { threshold: 0.3 }).observe(chat);
@@ -88,6 +92,7 @@
     running = true;
     while (visible) {
       msgs.forEach(m => (m.style.display = 'none'));
+      chat.scrollTop = 0;
       setLead('', 'Nuevo', '—', '15%', 'Responder al cliente.');
       await wait(600);
       for (let i = 0; i < msgs.length; i++) {
