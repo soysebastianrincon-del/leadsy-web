@@ -490,3 +490,17 @@ details .ans p+p{margin-top:12px}
   .swipe-hint{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
 }
 .swipe-hint{display:none}
+
+/* Espacios más compactos (pedido 2026-12-17) */
+.section{padding:88px 0}
+.head{margin-bottom:48px}
+.cmp{margin-top:64px}
+/* cada pestaña toma su propio alto: sin hueco debajo de las pestañas cortas */
+.tab-panels{display:block}
+.tab-panel.off{display:none}
+.tab-panel:not(.off){animation:tabIn .35s var(--ease)}
+@keyframes tabIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+.tab-panel.row-f{align-items:center}
+.tab-panel .vis{min-height:0}
+@media (max-width:900px){.section{padding:64px 0}.head{margin-bottom:36px}}
+@media (prefers-reduced-motion:reduce){.tab-panel:not(.off){animation:none}}
