@@ -35,3 +35,9 @@
 - [x] Conversación del hero dentro de una caja de alto fijo: ya no hace saltar la página.
 - [x] Audios, imágenes, agenda y automatizaciones: bloque nuevo + nota de voz en la conversación del hero.
 - [x] Quitado todo lo de "14 días de prueba" y "sin tarjeta".
+
+## Comentario del cliente 2026-12-17 (audio): "la página es muy larga, ¿se puede con pestañitas?" — hecho
+- [x] "Plataforma" en 5 pestañas (Responde 24/7, Califica leads, Da seguimiento, Pasa a tu equipo, Audios e imágenes).
+- [x] "Cómo funciona" en 2 pestañas (Los 3 pasos / Lo que cambia en tu negocio).
+- [x] Celular: barra fija de temas debajo del menú que marca la sección actual; industrias y planes se deslizan de lado.
+- Resultado: escritorio de ~11.400 px a ~8.800 px; celular de ~18.400 px a ~10.500 px.

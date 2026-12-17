@@ -109,3 +109,48 @@
     running = false;
   }
 })();
+
+/* Pestañas accesibles (flechas, Inicio, Fin) */
+document.querySelectorAll('[data-tabs]').forEach(box => {
+  const tabs = [...box.querySelectorAll('[role=tab]')];
+  const select = t => {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on);
+      x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).classList.toggle('off', !on);
+    });
+    t.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (n === undefined) return;
+      e.preventDefault();
+      const nt = tabs[(n + tabs.length) % tabs.length];
+      nt.focus(); select(nt);
+    });
+  });
+});
+
+/* Barra de temas en celular: aparece después de la portada y marca dónde va la persona */
+(() => {
+  const bar = document.getElementById('topics');
+  if (!bar) return;
+  const links = [...bar.querySelectorAll('a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  const hero = document.querySelector('main > section');
+  const update = () => {
+    bar.classList.toggle('show', hero.getBoundingClientRect().bottom < 80);
+    let cur = -1;
+    secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < 160) cur = i; });
+    links.forEach((a, i) => {
+      const on = i === cur;
+      if (on && !a.classList.contains('on')) a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      a.classList.toggle('on', on);
+    });
+  };
+  addEventListener('scroll', update, { passive: true });
+  update();
+})();

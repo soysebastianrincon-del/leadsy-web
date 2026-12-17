@@ -451,3 +451,42 @@ details .ans p+p{margin-top:12px}
   .caps-g{grid-template-columns:1fr}
   .msg.audio{min-width:0;max-width:90%}
 }
+
+/* Pestañas (Plataforma y Cómo funciona) */
+.tab-list{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.tab-list [role=tab]{font:500 15px "Inter";color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 18px;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.tab-list [role=tab][aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.mist .tab-list [role=tab]{background:var(--paper)}
+.mist .tab-list [role=tab][aria-selected=true]{background:var(--ink)}
+@media (hover:hover){.tab-list [role=tab]:not([aria-selected=true]):hover{color:var(--text);border-color:var(--teal)}}
+.tab-list [role=tab]:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+/* todas las pestañas ocupan la misma celda: la sección no cambia de alto al cambiar de pestaña */
+.tab-panels{display:grid}
+.tab-panel{grid-area:1/1;transition:opacity .35s var(--ease),translate .35s var(--ease)}
+.tab-panel.off{visibility:hidden;opacity:0;translate:0 8px;pointer-events:none}
+.tab-panel:focus-visible{outline:2px solid var(--teal);outline-offset:6px;border-radius:12px}
+.tab-panel.row-f{align-items:start}
+.tab-panel .vis{min-height:400px}
+#como-funciona .cmp{margin-top:0}
+
+/* Barra de temas fija (solo celular) */
+.topics{display:none}
+@media (max-width:900px){
+  html{scroll-padding-top:128px}
+  .topics{display:flex;gap:6px;position:fixed;top:72px;left:0;right:0;z-index:49;background:var(--ink);padding:8px 16px 10px;overflow-x:auto;scrollbar-width:none;box-shadow:0 1px 0 var(--line-dark);translate:0 -110%;transition:translate .3s var(--ease)}
+  .topics::-webkit-scrollbar{display:none}
+  .topics.show{translate:0 0}
+  .topics a{flex:none;color:var(--on-dark);text-decoration:none;font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid var(--line-dark)}
+  .topics a.on{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+  .tab-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -24px 28px;padding:0 24px}
+  .tab-list::-webkit-scrollbar{display:none}
+  .tab-list [role=tab]{flex:none}
+  .tab-panel .vis{min-height:0}
+  /* industrias y planes: se deslizan de lado en vez de apilarse */
+  .ind,.plans{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;gap:12px;margin:0 -24px;padding:4px 24px 12px;max-width:none;scrollbar-width:none}
+  .ind::-webkit-scrollbar,.plans::-webkit-scrollbar{display:none}
+  .ind>*{flex:0 0 72%;scroll-snap-align:start}
+  .plans>*{flex:0 0 84%;scroll-snap-align:start}
+  .swipe-hint{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+}
+.swipe-hint{display:none}

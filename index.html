@@ -60,6 +60,15 @@
   </div>
 </header>
 
+
+<nav class="topics" id="topics" aria-label="Temas de la página">
+  <a href="#plataforma">Qué hace</a>
+  <a href="#como-funciona">Cómo funciona</a>
+  <a href="#industrias">Industrias</a>
+  <a href="#pauta">Pauta</a>
+  <a href="#precios">Precios</a>
+  <a href="#faq">Preguntas</a>
+</nav>
 <main id="contenido">
 
 <!-- HERO -->
@@ -127,9 +136,17 @@
       <p class="lead">Deja de perder oportunidades por no responder a tiempo. Con Leadsy atiendes, das seguimiento y conviertes más clientes automáticamente.</p>
     </div>
 
-    <div class="rows">
-      <div class="row-f">
-        <div class="row-copy rv">
+    <div class="tabs rv" data-tabs>
+      <div class="tab-list" role="tablist" aria-label="Qué hace tu agente">
+      <button type="button" role="tab" id="pt-0" aria-controls="pp-0" aria-selected="true" tabindex="0">Responde 24/7</button>
+      <button type="button" role="tab" id="pt-1" aria-controls="pp-1" aria-selected="false" tabindex="-1">Califica leads</button>
+      <button type="button" role="tab" id="pt-2" aria-controls="pp-2" aria-selected="false" tabindex="-1">Da seguimiento</button>
+      <button type="button" role="tab" id="pt-3" aria-controls="pp-3" aria-selected="false" tabindex="-1">Pasa a tu equipo</button>
+      <button type="button" role="tab" id="pt-4" aria-controls="pp-4" aria-selected="false" tabindex="-1">Audios e imágenes</button>
+      </div>
+      <div class="tab-panels">
+      <div class="row-f tab-panel" role="tabpanel" id="pp-0" aria-labelledby="pt-0" tabindex="0">
+        <div class="row-copy">
           <h3>Responde en segundos, a cualquier hora</h3>
           <p>Cada cliente recibe respuesta al instante, también a las 11 de la noche o un domingo. Tu agente conversa como un asesor real, directamente en WhatsApp.</p>
           <ul>
@@ -137,7 +154,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg><div><b>Atención por WhatsApp 24/7</b><span>Conversa con tus prospectos donde ya están, sin apps nuevas.</span></div></li>
           </ul>
         </div>
-        <div class="vis rv">
+        <div class="vis">
           <div class="panel">
             <h4>Domingo · mensajes atendidos por el agente</h4>
             <div class="tl">
@@ -149,9 +166,8 @@
           </div>
         </div>
       </div>
-
-      <div class="row-f">
-        <div class="row-copy rv">
+      <div class="row-f tab-panel off" role="tabpanel" id="pp-1" aria-labelledby="pt-1" tabindex="0">
+        <div class="row-copy">
           <h3>Sabe quién está listo para comprar</h3>
           <p>El agente hace las preguntas correctas, resuelve precios y objeciones, y le pasa a tu equipo las oportunidades de mayor valor primero.</p>
           <ul>
@@ -159,7 +175,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><div><b>Respuestas inteligentes</b><span>Resuelve preguntas frecuentes, precios y objeciones por sí solo.</span></div></li>
           </ul>
         </div>
-        <div class="vis rv">
+        <div class="vis">
           <div class="panel">
             <h4>Leads de hoy, ordenados por intención</h4>
             <div class="ll"><span class="av" style="background:#7b5cf5">LM</span><div><b>Laura M.</b><small>Agendó visita</small></div><span class="badge b-hi">Alta</span></div>
@@ -169,9 +185,8 @@
           </div>
         </div>
       </div>
-
-      <div class="row-f">
-        <div class="row-copy rv">
+      <div class="row-f tab-panel off" role="tabpanel" id="pp-2" aria-labelledby="pt-2" tabindex="0">
+        <div class="row-copy">
           <h3>Hace el seguimiento que tu equipo no alcanza</h3>
           <p>La mayoría de las ventas se pierden en el “te escribo luego”. Leadsy retoma cada conversación en el momento justo, sin que nadie tenga que acordarse.</p>
           <ul>
@@ -179,7 +194,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><div><b>Más conversiones</b><span>Respuestas rápidas y constantes convierten más prospectos en clientes.</span></div></li>
           </ul>
         </div>
-        <div class="vis rv">
+        <div class="vis">
           <div class="panel">
             <h4>Seguimiento automático · Julián P.</h4>
             <div class="seq">
@@ -191,9 +206,8 @@
         </div>
 
       </div>
-
-      <div class="row-f">
-        <div class="row-copy rv">
+      <div class="row-f tab-panel off" role="tabpanel" id="pp-3" aria-labelledby="pt-3" tabindex="0">
+        <div class="row-copy">
           <h3>Sabe cuándo pasarle la conversación a tu equipo</h3>
           <p>Si un cliente pide hablar con una persona, tiene un caso especial o está listo para cerrar una venta grande, el agente avisa a tu asesor y le entrega la conversación con todo el contexto. Nadie tiene que preguntar dos veces lo mismo.</p>
           <ul>
@@ -201,7 +215,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><div><b>Resumen listo para el asesor</b><span>Qué busca el cliente, qué se le respondió y cuál es el siguiente paso.</span></div></li>
           </ul>
         </div>
-        <div class="vis rv">
+        <div class="vis">
           <div class="panel">
             <h4>Conversación transferida · Carolina R.</h4>
             <div class="hand">
@@ -216,15 +230,28 @@
           </div>
         </div>
       </div>
-    </div>
-
-    <div class="caps rv">
-      <h3 class="cmp-t">Entiende a tus clientes como los entiende tu equipo</h3>
-      <div class="caps-g rv-group">
-        <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg><div><b>Escucha notas de voz</b><span>Entiende los audios de WhatsApp y responde sin pedirle al cliente que escriba.</span></div></div>
-        <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg><div><b>Lee imágenes</b><span>Reconoce la foto de un producto, una captura o un comprobante de pago que te envían.</span></div></div>
-        <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div><b>Agenda citas y visitas</b><span>Ofrece horarios, confirma y avisa a tu asesor.</span></div></div>
-        <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div><b>Automatizaciones</b><span>Etiqueta leads, los mueve de etapa, actualiza tu CRM y avisa a tu equipo sin trabajo manual.</span></div></div>
+      <div class="row-f tab-panel off" role="tabpanel" id="pp-4" aria-labelledby="pt-4" tabindex="0">
+        <div class="row-copy">
+          <h3>Escucha audios, lee imágenes y automatiza tareas</h3>
+          <p>Tus clientes no siempre escriben: mandan notas de voz, fotos y comprobantes. El agente los entiende como lo haría tu equipo y además hace el trabajo repetitivo por ti.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg><div><b>Escucha notas de voz</b><span>Entiende los audios de WhatsApp y responde sin pedirle al cliente que escriba.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg><div><b>Lee imágenes</b><span>Reconoce la foto de un producto, una captura o un comprobante de pago.</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div><b>Automatizaciones</b><span>Agenda citas, etiqueta leads, los mueve de etapa, actualiza tu CRM y avisa a tu equipo.</span></div></li>
+          </ul>
+        </div>
+        <div class="vis">
+          <div class="panel">
+            <h4>Lo que hizo el agente en esta conversación</h4>
+            <div class="tl">
+              <div class="tl-i"><time>Nota de voz</time><p><b>Entendida</b> · “¿Lo tienen en talla M y color negro?”</p></div>
+              <div class="tl-i"><time>Imagen</time><p><b>Comprobante leído</b> · transferencia por $189.000</p></div>
+              <div class="tl-i"><time>CRM</time><p><b>Lead movido</b> a “Pago recibido”</p></div>
+              <div class="tl-i"><time>Equipo</time><p><b>Aviso a bodega</b> · preparar envío</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
       </div>
     </div>
   </div>
@@ -237,14 +264,22 @@
       <h2>Tu agente trabajando en tres pasos</h2>
       <p class="lead">No te entregamos una herramienta para que la configures solo. Nuestro equipo lo diseña contigo, lo entrena y lo pone a vender.</p>
     </div>
-    <ol class="how rv-group">
+    <div class="tabs rv" data-tabs>
+      <div class="tab-list" role="tablist" aria-label="Cómo funciona Leadsy">
+      <button type="button" role="tab" id="ht-0" aria-controls="hp-0" aria-selected="true" tabindex="0">Los 3 pasos</button>
+      <button type="button" role="tab" id="ht-1" aria-controls="hp-1" aria-selected="false" tabindex="-1">Lo que cambia en tu negocio</button>
+      </div>
+      <div class="tab-panels">
+      <div class="tab-panel" role="tabpanel" id="hp-0" aria-labelledby="ht-0" tabindex="0">
+    <ol class="how">
       <li><span class="how-n">1</span><h3>Nos cuentas cómo vendes</h3><p>Qué ofreces, qué preguntan tus clientes, qué objeciones aparecen y cuándo debe entrar tu equipo.</p></li>
       <li><span class="how-n">2</span><h3>Lo entrenamos con tu información</h3><p>Tu web, catálogo, precios, preguntas frecuentes y documentos. El agente aprende a hablar como tu marca.</p></li>
       <li><span class="how-n">3</span><h3>Lo conectamos y lo mejoramos</h3><p>Lo activamos en WhatsApp y tus demás canales, revisamos sus conversaciones y lo ajustamos para que convierta más.</p></li>
     </ol>
 
-    <div class="cmp rv">
-      <h3 class="cmp-t">Lo que cambia en tu negocio</h3>
+      </div>
+      <div class="tab-panel off" role="tabpanel" id="hp-1" aria-labelledby="ht-1" tabindex="0">
+    <div class="cmp">
       <div class="cmp-tb" role="table" aria-label="Comparación de la atención sin Leadsy y con Leadsy">
         <div class="cmp-r cmp-h" role="row"><span role="columnheader"></span><span role="columnheader">Sin Leadsy</span><span role="columnheader">Con Leadsy</span></div>
         <div class="cmp-r" role="row"><b role="rowheader">Mensajes de noche y fines de semana</b><span role="cell">Se responden al otro día, cuando el cliente ya compró en otro lado</span><span role="cell">Respuesta en segundos, a cualquier hora</span></div>
@@ -252,6 +287,9 @@
         <div class="cmp-r" role="row"><b role="rowheader">Seguimiento</b><span role="cell">Depende de que alguien se acuerde</span><span role="cell">Automático, en el momento justo</span></div>
         <div class="cmp-r" role="row"><b role="rowheader">Tu equipo comercial</b><span role="cell">Responde las mismas preguntas todo el día</span><span role="cell">Se dedica a cerrar las oportunidades de mayor valor</span></div>
         <div class="cmp-r" role="row"><b role="rowheader">Canales</b><span role="cell">WhatsApp, Instagram y web por separado</span><span role="cell">Un solo agente atiende todos</span></div>
+      </div>
+    </div>
+      </div>
       </div>
     </div>
   </div>
@@ -295,6 +333,7 @@
       <article class="ind-c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20V8M2 14h20v6M22 20v-4M6 11a2 2 0 1 0 0-.01M10 14V10h8a4 4 0 0 1 4 4"/></svg><h3>Hoteles</h3><p>Responde disponibilidad y lleva al huésped a reservar.</p><span class="count">3 agentes</span></article>
       <a class="ind-c cta" data-ev="cta_industria" href="https://wa.me/573160520942?text=Hola%20Leadsy,%20quiero%20un%20agente%20para%20mi%20sector" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><h3>¿Tu sector no está?</h3><p>Cuéntanos cómo vendes y diseñamos el agente para tu negocio.</p></a>
     </div>
+    <p class="swipe-hint" aria-hidden="true">Desliza para ver más →</p>
   </div>
 </section>
 
@@ -371,6 +410,7 @@
         <a class="btn btn-line" data-ev="cta_plan_pro" href="https://wa.me/573160520942?text=Hola%20Leadsy,%20quiero%20agendar%20una%20demo%20del%20plan%20Pro" target="_blank" rel="noopener">Agenda una demo</a>
       </article>
     </div>
+    <p class="swipe-hint" aria-hidden="true">Desliza para ver más →</p>
     <p class="plans-note">Precios mensuales.</p>
   </div>
 </section>
