@@ -1,6 +1,6 @@
 (() => {
-  // ID de medición de Google Analytics. PENDIENTE: pegar aquí el G-XXXXXXX del cliente.
-  const GA_ID = '';
+  // ID de medición de Google Analytics (propiedad "Leadsy" en la cuenta Since).
+  const GA_ID = 'G-1VW5YD4VB0';
   const CK = 'leadsy_cookies';
 
   /* ---------- Menú ---------- */

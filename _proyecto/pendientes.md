@@ -41,3 +41,8 @@
 - [x] "Cómo funciona" en 2 pestañas (Los 3 pasos / Lo que cambia en tu negocio).
 - [x] Celular: barra fija de temas debajo del menú que marca la sección actual; industrias y planes se deslizan de lado.
 - Resultado: escritorio de ~11.400 px a ~8.800 px; celular de ~18.400 px a ~10.500 px.
+
+## Google (2026-12-18)
+- [x] Google Analytics: propiedad "Leadsy" (G-1VW5YD4VB0) dentro de la cuenta Since de soysebastianrincon@gmail.com; solo carga si la persona acepta cookies. Cuenta clic_whatsapp por botón.
+- [x] Search Console: propiedad de dominio leadsy.com.co (cuenta soysebastianrincon@gmail.com), verificada con registro TXT en mi.com.co.
+- [ ] Si se quiere que crmleadsy@gmail.com sea dueño/usuario, agregarlo en Search Console y Analytics.
